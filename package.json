@@ -1,5 +1,5 @@
 {
-  "name": "always-aciroo-baileys-telegram"
+  "name": "always-aciroo-baileys-telegram", 
   "version": "2.5.0",
   "description": "Telegram Bot API - runtime-agnostic TypeScript client (v2).",
   "type": "module",
@@ -68,6 +68,7 @@
   ],
   "scripts": {
     "build": "zshy --project tsconfig.build.json",
+    "prepare": "npm run build",
     "postbuild": "node scripts/fix-cjs-sourcemaps.mjs",
     "typecheck": "tsc --noEmit",
     "test": "bun test test/unit",
